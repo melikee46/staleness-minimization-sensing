@@ -1,5 +1,10 @@
 # Staleness Minimization of Sensing Under Multiple Real-Time Observations
 
+![Python](https://img.shields.io/badge/python-3.9%2B-blue)
+![MATLAB](https://img.shields.io/badge/MATLAB-R2020a%2B-orange)
+![License](https://img.shields.io/badge/license-MIT-green)
+![Tests](https://img.shields.io/badge/tests-pytest-brightgreen)
+
 Numerical computation and optimization of expected quadratic delay (**staleness**) for a triangularly distributed event on $[0, 1]$ monitored by two real-time observation points ($t_1 < t_2$), implemented in both **Python** and **MATLAB**.
 
 **Authors:** Melike Arslan, Leonardo Badia
@@ -30,6 +35,14 @@ The optimization problem finds $(t_1^*, t_2^*)$ minimizing $\mathbb{E}[P(t_1, t_
 
 ---
 
+## Example Output
+
+![Optimal observation points](figures/optimal_points.png)
+
+*Triangular PDF with the optimal observation instants $t_1^*$ and $t_2^*$ marked.*
+
+---
+
 ## Project Structure
 
 ```text
@@ -39,6 +52,7 @@ staleness-minimization-sensing/
 ├── .gitignore
 ├── requirements.txt
 ├── python/
+│   ├── __init__.py              # Makes `python/` a package for clean imports
 │   ├── staleness.py             # Core PDF, expected penalty, optimization, and plotting
 │   ├── test_staleness.py        # pytest unit test suite
 │   └── requirements.txt         # Python dependencies including pytest
